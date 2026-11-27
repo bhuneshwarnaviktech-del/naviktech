@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>NavikTech Solutions — Build. Fix. Enhance.</title>
+<title>NavikTech Solutions — Billing Software, Websites, Apps &amp; Automation</title>
+<meta name="description" content="NavikTech Solutions builds billing and inventory software, business websites with SEO, mobile and web apps, WhatsApp and AI automation. Makers of Saudika and LegalTrack."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
@@ -277,6 +278,16 @@ footer{background:var(--navy-deep);color:#fff;padding:60px 48px 32px}
   .hero-badge{font-size:10px}
   .why-num{font-size:28px}
 }
+
+/* ADDITIONS */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.vid-wrap{max-width:860px;margin:32px auto 0}
+.vid-tabs{display:flex;gap:10px;justify-content:center;margin-bottom:16px}
+.vid-tabs button{font:inherit;font-size:14px;font-weight:600;padding:9px 22px;border-radius:999px;border:1.5px solid var(--border-dark);background:#fff;color:var(--navy);cursor:pointer}
+.vid-tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.vid-wrap video{width:100%;aspect-ratio:16/9;display:block;border-radius:var(--r-lg);border:1px solid var(--border);background:var(--navy-deep)}
+@media(max-width:1024px){.svc-grid{grid-template-columns:1fr 1fr}.nav-links{gap:18px}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1474,6 +1485,7 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
   </a>
   <div class="nav-links">
     <a href="#services">Services</a>
+    <a href="#video">Video</a>
     <a href="#solutions">Solutions</a>
     <a href="#about">About</a>
     <a href="#products">Products</a>
@@ -1483,8 +1495,12 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
   <div class="nav-right">
     
     <a href="#contact" class="nav-cta">Book a call</a>
+    <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
+<div class="nav-mobile-menu">
+  <a href="#services">Services</a><a href="#video">Video</a><a href="#products">Products</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div>
 
 <!-- HERO -->
 <div class="hero">
@@ -1498,52 +1514,75 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
     </div>
   </div>
 
+</div>
+
 <!-- TRUST BAR -->
 <div class="trust">
   <div class="trust-item"><div class="trust-num">5+</div><div class="trust-lbl">Projects delivered</div></div>
   <div class="trust-item"><div class="trust-num">Full-stack</div><div class="trust-lbl">End-to-end coverage</div></div>
   <div class="trust-item"><div class="trust-num">AI-first</div><div class="trust-lbl">Agentic approach</div></div>
-  <div class="trust-item"><div class="trust-num">24/7</div><div class="trust-lbl">Support & SLA</div></div>
+  <div class="trust-item"><div class="trust-num">Mon–Sat</div><div class="trust-lbl">Support, 9am–7pm IST</div></div>
   <div class="trust-item"><div class="trust-num">Delhi</div><div class="trust-lbl">Based in New Delhi</div></div>
+</div>
+
+<!-- VIDEO -->
+<div class="section bg-off" id="video">
+  <div class="eyebrow" style="text-align:center">Watch</div>
+  <div class="sec-title" style="text-align:center">Watch NavikTech</div>
+  <div class="vid-wrap">
+    <div class="vid-tabs"><button type="button" class="on" data-lang="en">English</button><button type="button" data-lang="hi" lang="hi">हिन्दी</button></div>
+    <video id="nt-video" controls playsinline preload="none" poster="/videos/naviktech-en.jpg" src="/videos/naviktech-en.mp4" aria-label="NavikTech introduction video"></video>
+  </div>
 </div>
 
 <!-- SERVICES -->
 <div class="section" id="services">
   <div class="eyebrow" style="text-align:center">What we do</div>
-  <div class="sec-title" style="text-align:center">End-to-end software services</div>
-  <div class="sec-sub" style="text-align:center;margin:0 auto 0 auto">From greenfield builds to legacy modernisation — we cover the full spectrum of software development for your business.</div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px">
+  <h2 class="sec-title" style="text-align:center">Software services for your business</h2>
+  <div class="sec-sub" style="text-align:center;margin:0 auto">From billing software and websites to apps and automation.</div>
+  <div class="svc-grid">
       <div class="svc">
         <div class="svc-icon" style="background:#e8f3fb"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="3" width="18" height="13" rx="2" stroke="#1e5fb5" stroke-width="1.5"/><path d="M7 8l3 3-3 3M12 14h4" stroke="#1e5fb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h4>Custom software development</h4>
-        <p>Web apps, APIs & platforms built on modern, scalable stacks with clean architecture.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Billing &amp; inventory software</h3>
+        <p>GST billing and stock control for traders and distributors.</p>
       </div>
       <div class="svc">
         <div class="svc-icon" style="background:#e4f5f1"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#2a8fa8" stroke-width="1.5"/><path d="M7 11h4l2-4 2 7 2-4h2" stroke="#2a8fa8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h4>Agentic AI integration</h4>
-        <p>Autonomous AI agents, LLM pipelines & intelligent automation for your product.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Business websites &amp; SEO</h3>
+        <p>Mobile-friendly websites that bring enquiries.</p>
       </div>
       <div class="svc">
         <div class="svc-icon" style="background:#eeedfe"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2L2 7l9 5 9-5-9-5z" stroke="#7a6dd8" stroke-width="1.5" stroke-linejoin="round"/><path d="M2 17l9 5 9-5M2 12l9 5 9-5" stroke="#7a6dd8" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-        <h4>Bug fixing & modernisation</h4>
-        <p>Deep debugging, refactoring & legacy system overhauls that actually last.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Google Business Profile setup</h3>
+        <p>Get found on Google Search and Maps.</p>
       </div>
       <div class="svc">
         <div class="svc-icon" style="background:#fdf0e8"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 18V9M3 9l4-4 4 4 4-4 4 4v9" stroke="#e07b45" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 18v-5h8v5" stroke="#e07b45" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h4>DevOps & cloud infra</h4>
-        <p>CI/CD pipelines, containers, and cloud-native architecture on AWS/GCP/Azure.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">WhatsApp automation</h3>
+        <p>Automated reminders and customer alerts.</p>
       </div>
       <div class="svc">
         <div class="svc-icon" style="background:#eaf3de"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="5" width="18" height="14" rx="2" stroke="#3B6D11" stroke-width="1.5"/><path d="M6 5V4a5 5 0 0110 0v1" stroke="#3B6D11" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-        <h4>Security & code audit</h4>
-        <p>Vulnerability assessments, penetration testing & security hardening.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Custom web apps</h3>
+        <p>Portals and dashboards built around your workflow.</p>
       </div>
       <div class="svc">
         <div class="svc-icon" style="background:#fbeaf0"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#d4537e" stroke-width="1.5"/><rect x="12" y="3" width="7" height="7" rx="1.5" stroke="#d4537e" stroke-width="1.5"/><rect x="3" y="12" width="7" height="7" rx="1.5" stroke="#d4537e" stroke-width="1.5"/><rect x="12" y="12" width="7" height="7" rx="1.5" stroke="#d4537e" stroke-width="1.5"/></svg></div>
-        <h4>Mobile app development</h4>
-        <p>iOS and Android apps — native or cross-platform, beautifully engineered.</p>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Mobile apps</h3>
+        <p>Android and iOS apps for your business.</p>
       </div>
-    </div>
+      <div class="svc">
+        <div class="svc-icon" style="background:#e8f3fb"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="3" width="18" height="13" rx="2" stroke="#1e5fb5" stroke-width="1.5"/><path d="M7 8l3 3-3 3M12 14h4" stroke="#1e5fb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">AI automation</h3>
+        <p>AI assistants and agents for repetitive work.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-icon" style="background:#e4f5f1"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#2a8fa8" stroke-width="1.5"/><path d="M7 11h4l2-4 2 7 2-4h2" stroke="#2a8fa8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 style="font-size:15px;color:var(--navy);margin-bottom:6px">Support &amp; maintenance</h3>
+        <p>Bug fixes, updates and upgrades.</p>
+      </div>
+  </div>
+</div>
 
 <!-- AI SECTION -->
 <div class="section bg-off" id="solutions">
@@ -1623,7 +1662,7 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
         <!-- Bottom code line -->
         <rect x="30" y="282" width="360" height="22" rx="6" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
         <text x="44" y="297" font-family="'DM Mono',monospace" font-size="8.5" fill="rgba(77,184,204,.9)">✓</text>
-        <text x="56" y="297" font-family="'DM Mono',monospace" font-size="8.5" fill="rgba(255,255,255,.4)">agent.run() — completed 12 tasks in 0.8s — cost saved: ₹4,200</text>
+        <text x="56" y="297" font-family="'DM Mono',monospace" font-size="8.5" fill="rgba(255,255,255,.4)">agent.run() — completed 12 tasks in 0.8s</text>
 
         <!-- Animated pulse on planner node -->
         <rect x="135" y="132" width="80" height="56" rx="8" fill="none" stroke="rgba(77,184,204,.6)" stroke-width="1.5">
@@ -1766,11 +1805,11 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
 
         <rect x="36" y="60" width="80" height="48" rx="8" fill="#e8f3fb" stroke="#cce3f5" stroke-width="1"/>
         <text x="76" y="81" font-family="'DM Sans',sans-serif" font-size="9" fill="#1e5fb5" font-weight="600" text-anchor="middle">✅ Tests pass</text>
-        <text x="76" y="95" font-family="'DM Sans',sans-serif" font-size="8" fill="#5a6a8a" text-anchor="middle">42/42 ✓</text>
+        <text x="76" y="95" font-family="'DM Sans',sans-serif" font-size="8" fill="#5a6a8a" text-anchor="middle">✓</text>
 
         <rect x="300" y="48" width="88" height="48" rx="8" fill="#eeedfe" stroke="#afa9ec" stroke-width="1"/>
         <text x="344" y="69" font-family="'DM Sans',sans-serif" font-size="9" fill="#534AB7" font-weight="600" text-anchor="middle">AI enhanced</text>
-        <text x="344" y="83" font-family="'DM Sans',sans-serif" font-size="8" fill="#7a6dd8" text-anchor="middle">+340% faster</text>
+        <text x="344" y="83" font-family="'DM Sans',sans-serif" font-size="8" fill="#7a6dd8" text-anchor="middle">Automation</text>
 
         <!-- New Delhi tag -->
         <rect x="150" y="322" width="120" height="26" rx="13" fill="#fff" stroke="#dde8f4" stroke-width="1"/>
@@ -1815,8 +1854,31 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
 <div class="section bg-off" id="products">
   <div class="eyebrow" style="text-align:center">Our products</div>
   <div class="sec-title" style="text-align:center">Software we build and stand behind</div>
-  <div class="sec-sub" style="text-align:center;margin:0 auto">Alongside client work, we build our own products — starting with tools that make everyday legal practice simpler.</div>
+  <div class="sec-sub" style="text-align:center;margin:0 auto">Alongside client work, we build our own products for distributors and legal professionals.</div>
   <div class="prod-grid">
+
+    <!-- Saudika -->
+    <div class="prod-card cp">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px">
+        <div style="display:flex;align-items:center;gap:12px">
+          <img src="/saudika/icon.svg" alt="Saudika logo" width="46" height="46">
+          <div>
+            <div style="font-size:18px;font-weight:700;color:var(--navy);line-height:1.15">Saudika</div>
+            <div style="font-size:12.5px;color:var(--light)">Distributor billing &amp; stock</div>
+          </div>
+        </div>
+        <span class="prod-pill" style="background:#fdf0e8;color:#b4470f">Early access</span>
+      </div>
+      <p style="font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:18px">GST billing, stock and collections software for distributors. <strong style="color:var(--navy)">Starter ₹331/month, billed yearly + GST</strong></p>
+      <div style="margin-bottom:24px">
+        <div class="prod-bul"><b style="color:#b4470f">✓</b>GST sales and purchase billing</div>
+        <div class="prod-bul"><b style="color:#b4470f">✓</b>Stock, expiry plan and physical count</div>
+        <div class="prod-bul"><b style="color:#b4470f">✓</b>Receipts, cheques, collections and reports</div>
+      </div>
+      <div style="margin-top:auto">
+        <a href="/products/saudika.html" class="prod-cta primary">Explore Saudika <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
 
     <!-- LegalTrack -->
     <div class="prod-card lt">
@@ -1825,42 +1887,19 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
           <div class="prod-logo" style="background:linear-gradient(140deg,#1D9E75,#157A5A)">L</div>
           <div>
             <div style="font-size:18px;font-weight:700;color:var(--navy);line-height:1.15">LegalTrack</div>
-            <div style="font-size:12.5px;color:var(--light)">Legal Tech · Mobile app</div>
+            <div style="font-size:12.5px;color:var(--light)">Legal Tech · Web &amp; mobile</div>
           </div>
         </div>
         <span class="prod-pill" style="background:#e6f6ef;color:#1D9E75"><span style="width:7px;height:7px;border-radius:50%;background:#1D9E75"></span>Live</span>
       </div>
-      <p style="font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:18px">Case management for Indian advocates — cases, documents, hearings and payments in one simple workflow.</p>
+      <p style="font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:18px">Case and practice management for Indian advocates and law firms — cases, hearings, clients and billing in one place.</p>
       <div style="margin-bottom:24px">
         <div class="prod-bul"><b style="color:#1D9E75">✓</b>Auto-syncs case status from eCourts</div>
-        <div class="prod-bul"><b style="color:#1D9E75">✓</b>Hearing reminders + client WhatsApp alerts</div>
-        <div class="prod-bul"><b style="color:#1D9E75">✓</b>Documents, notes &amp; fee tracking per case</div>
+        <div class="prod-bul"><b style="color:#1D9E75">✓</b>Cause lists, hearing reminders and client WhatsApp alerts</div>
+        <div class="prod-bul"><b style="color:#1D9E75">✓</b>Client portal, drafting, fee tracking and billing</div>
       </div>
       <div style="margin-top:auto">
         <a href="/products/legaltrack.html" class="prod-cta primary">Explore LegalTrack <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <!-- CasePulse -->
-    <div class="prod-card cp">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px">
-        <div style="display:flex;align-items:center;gap:12px">
-          <div class="prod-logo" style="background:linear-gradient(140deg,#7a6dd8,#5f52c0)">C</div>
-          <div>
-            <div style="font-size:18px;font-weight:700;color:var(--navy);line-height:1.15">CasePulse</div>
-            <div style="font-size:12.5px;color:var(--light)">Legal Tech · Web platform</div>
-          </div>
-        </div>
-        <span class="prod-pill" style="background:#efeefe;color:var(--purple)"><span style="width:7px;height:7px;border-radius:50%;background:var(--purple)"></span>New</span>
-      </div>
-      <p style="font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:18px">The complete practice-management platform for law firms — cause lists, client portal, drafting, time &amp; billing in one place.</p>
-      <div style="margin-bottom:24px">
-        <div class="prod-bul"><b style="color:var(--purple)">✓</b>Daily cause list &amp; live display board</div>
-        <div class="prod-bul"><b style="color:var(--purple)">✓</b>Client portal + automatic case alerts</div>
-        <div class="prod-bul"><b style="color:var(--purple)">✓</b>Calendar, drafting, time &amp; billing</div>
-      </div>
-      <div style="margin-top:auto">
-        <a href="/products/casepulse.html" class="prod-cta primary">Explore CasePulse <span aria-hidden="true">→</span></a>
       </div>
     </div>
 
@@ -1868,7 +1907,7 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
 </div>
 
 <!-- CLIENTS -->
-<div class="clients">
+<div class="clients" id="clients">
   <p class="clients-lbl">Trusted by businesses across India</p>
   <p style="font-size:16px;color:var(--muted);margin-bottom:36px">Companies that trust NavikTech to build and power their software</p>
   <div class="clients-row" style="justify-content:center;gap:16px">
@@ -1876,21 +1915,21 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
       <div style="width:40px;height:40px;border-radius:10px;background:#e8f3fb;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#1e5fb5;flex-shrink:0">SC</div>
       <div style="text-align:left">
         <div style="font-size:14px;font-weight:700;color:#0f1f4b">Shipra Sun City</div>
-        <div style="font-size:12px;color:#8898b8;font-weight:400">Ghaziabad</div>
+        <div style="font-size:12px;color:#8898b8;font-weight:400">Ghaziabad<br>Website development</div>
       </div>
     </div>
     <div class="chip">
       <div style="width:40px;height:40px;border-radius:10px;background:#eeedfe;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#7a6dd8;flex-shrink:0">AL</div>
       <div style="text-align:left">
         <div style="font-size:14px;font-weight:700;color:#0f1f4b">ACM Legal</div>
-        <div style="font-size:12px;color:#8898b8;font-weight:400">New Delhi</div>
+        <div style="font-size:12px;color:#8898b8;font-weight:400">New Delhi<br>SEO and website updates</div>
       </div>
     </div>
     <div class="chip">
       <div style="width:40px;height:40px;border-radius:10px;background:#eaf3de;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#3B6D11;flex-shrink:0">PV</div>
       <div style="text-align:left">
         <div style="font-size:14px;font-weight:700;color:#0f1f4b">PR Vedic Farm</div>
-        <div style="font-size:12px;color:#8898b8;font-weight:400">Muzaffarpur, Bihar</div>
+        <div style="font-size:12px;color:#8898b8;font-weight:400">Muzaffarpur, Bihar<br>Website, billing and inventory system</div>
       </div>
     </div>
   </div>
@@ -1911,8 +1950,8 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
       </div>
       <div style="font-size:19px;font-weight:700;color:#0f1f4b;margin-bottom:8px">Send an Email</div>
       <div style="font-size:14px;color:#5a6a8a;margin-bottom:24px;line-height:1.65">Describe your project and we'll respond within 24 hours</div>
-      <a href="mailto:mail@naviktech.co.in" style="display:inline-block;background:#0f1f4b;color:#fff;font-size:14px;font-weight:600;padding:12px 22px;border-radius:8px;text-decoration:none;font-family:inherit">
-        mail@naviktech.co.in
+      <a href="mailto:mail.naviktech@gmail.com" style="display:inline-block;background:#0f1f4b;color:#fff;font-size:14px;font-weight:600;padding:12px 22px;border-radius:8px;text-decoration:none;font-family:inherit">
+        mail.naviktech@gmail.com
       </a>
     </div>
 
@@ -1926,6 +1965,7 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:52px;width:52px;object-fit:contain;f
       <a href="tel:+919315696482" style="display:inline-block;background:#2a8fa8;color:#fff;font-size:14px;font-weight:600;padding:12px 22px;border-radius:8px;text-decoration:none;font-family:inherit">
         +91 93156 96482
       </a>
+      <div style="margin-top:12px"><a href="https://wa.me/919315696482?text=Hi%20NavikTech%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="font-size:14px;font-weight:600;color:#157A5A">Or message us on WhatsApp →</a></div>
     </div>
 
   </div>
@@ -3126,45 +3166,49 @@ uST3+fJ8Tmer5UcmSjLSi2tf6P/Z" style="height:48px;width:auto;mix-blend-mode:scree
       </div>
       <p class="foot-brand-desc">We build, fix, and enhance software for businesses — powered by cutting-edge Agentic AI and deep engineering expertise.</p>
       <div class="foot-contact">
-        <a href="mailto:mail@naviktech.co.in">mail@naviktech.co.in</a>
+        <a href="mailto:mail.naviktech@gmail.com">mail.naviktech@gmail.com</a>
         <a href="https://naviktech.co.in">naviktech.co.in</a>
-        <span>New Delhi, India</span>
+        <span>E-633, 2nd Floor, Ganesh Nagar 2, Shakarpur, New Delhi 110096</span>
       </div>
     </div>
     <div class="foot-col">
       <h5>Services</h5>
-      <a href="#">Custom dev</a>
-      <a href="#">AI integration</a>
-      <a href="#">Bug fixing</a>
-      <a href="#">DevOps & Cloud</a>
-      <a href="#">Mobile apps</a>
+      <a href="#services">Billing &amp; inventory</a>
+      <a href="#services">Websites &amp; SEO</a>
+      <a href="#services">Web &amp; mobile apps</a>
+      <a href="#services">WhatsApp &amp; AI automation</a>
+      <a href="#services">Support &amp; maintenance</a>
     </div>
     <div class="foot-col">
-      <h5>Solutions</h5>
-      <a href="#">New products</a>
-      <a href="#">AI enhancement</a>
-      <a href="#">Modernisation</a>
-      <a href="#">Cloud migration</a>
-      <a href="#">Security audit</a>
+      <h5>Products</h5>
+      <a href="/products/saudika.html">Saudika</a>
+      <a href="/products/legaltrack.html">LegalTrack</a>
     </div>
     <div class="foot-col">
       <h5>Company</h5>
-      <a href="#">About us</a>
-      <a href="#">Case studies</a>
-      <a href="#">Blog</a>
-      <a href="#">Careers</a>
-      <a href="#">Contact</a>
+      <a href="#about">About us</a>
+      <a href="#clients">Clients</a>
+      <a href="#contact">Contact</a>
     </div>
   </div>
   <div class="foot-bot">
-    <p>© 2025 NavikTech Solutions Private Limited · All rights reserved</p>
-    <div class="soc-row">
-      <div class="soc"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div>
-      <div class="soc"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></div>
-      <div class="soc"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></div>
+    <p>© 2026 NavikTech Solutions Private Limited · All rights reserved</p>
+    <p><a href="/legal/privacy.html" style="color:rgba(255,255,255,.75)">Privacy Policy</a> · <a href="/legal/terms.html" style="color:rgba(255,255,255,.75)">Terms of Use</a> · <a href="/legal/disclaimer.html" style="color:rgba(255,255,255,.75)">Disclaimer</a> · <a href="/legal/refund.html" style="color:rgba(255,255,255,.75)">Refund &amp; Cancellation</a></p>
     </div>
-  </div>
 </footer>
 
+<script>
+(function(){
+  var h=document.querySelector('.nav-hamburger'),m=document.querySelector('.nav-mobile-menu');
+  function set(o){h.classList.toggle('open',o);m.classList.toggle('open',o);h.setAttribute('aria-expanded',o)}
+  h.addEventListener('click',function(){set(!m.classList.contains('open'))});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  var v=document.getElementById('nt-video'),b=document.querySelectorAll('.vid-tabs button');
+  b.forEach(function(x){x.addEventListener('click',function(){
+    b.forEach(function(y){y.classList.toggle('on',y===x)});
+    v.pause();v.poster='/videos/naviktech-'+x.dataset.lang+'.jpg';v.src='/videos/naviktech-'+x.dataset.lang+'.mp4';v.load();
+  })});
+})();
+</script>
 </body>
 </html>
