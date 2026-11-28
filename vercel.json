@@ -1,3 +1,14 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "redirects": [
+    {
+      "source": "/products/casepulse.html",
+      "destination": "/products/vidhora.html#firms",
+      "permanent": true
+    },
+    {
+      "source": "/products/legaltrack.html",
+      "destination": "/products/vidhora.html",
+      "permanent": true
+    }
+  ]
 }

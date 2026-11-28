@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naviktech.co.in/sitemap.xml
