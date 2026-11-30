@@ -1,0 +1,106 @@
+/* Shorter pages. Works with compact.js. */
+:root{--cp:#0f1f4b}
+body.cp-vidhora{--cp:#157A5A}
+body.cp-saudika{--cp:#c2410c}
+.cp-panel[hidden],.cp-hide,.cp-more{display:none!important}
+.cp-panel{scroll-margin-top:150px}
+.cp-tablist{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:28px 16px 8px}
+.cp-tablist button{flex:none;font:600 14px/1 inherit;font-family:inherit;padding:12px 18px;border-radius:99px;border:1.5px solid var(--cp);background:#fff;color:var(--cp);cursor:pointer}
+.cp-tablist button[aria-selected="true"]{background:var(--cp);color:#fff}
+.cp-tablist button:focus-visible,.cp-fold>summary:focus-visible,.cp-morebtn:focus-visible{outline:3px solid #1e5fb5;outline-offset:2px}
+.cp-fold{max-width:1100px;margin:12px auto 0;border:1px solid #d8e0ea;border-radius:12px;background:#fff;text-align:left}
+.cp-fold>summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.cp-fold>summary::-webkit-details-marker{display:none}
+.cp-fold>summary::after{content:"+";font-size:22px;line-height:1;color:var(--cp)}
+.cp-fold[open]>summary::after{content:"\2212"}
+.cp-fold>summary>*,.cp-fold>summary h2,.cp-fold>summary h3{margin:0!important;padding:0!important;font-size:17px!important}
+.cp-fold>:not(summary){margin:0!important;padding:0 12px 14px!important}
+.cp-morebtn{display:block;margin:18px auto 0;font:600 14px/1 inherit;font-family:inherit;padding:12px 20px;border-radius:8px;border:1.5px solid var(--cp);background:transparent;color:var(--cp);cursor:pointer}
+.cp-hint{display:none}
+
+/* Home */
+.cp-home .section{padding-top:40px!important;padding-bottom:40px!important}
+.cp-home .hero{padding-top:40px!important;padding-bottom:36px!important}
+.cp-home .clients{padding-top:32px!important;padding-bottom:32px!important}
+.cp-home .clients .clients-lbl+p{margin-bottom:18px!important}
+.cp-home .sec-title{margin-bottom:8px}
+.cp-home .cp-tabs{background:#fff}
+.cp-home .cp-tabs .section{border:0;background:#fff;padding-top:20px!important}
+.cp-home .cp-tabs .eyebrow{display:none}
+.cp-home .vid-wrap{max-width:600px;margin-left:auto;margin-right:auto}
+.cp-home #faq{padding-top:24px!important;padding-bottom:24px!important}
+.cp-home #faq>.eyebrow{display:none}
+.cp-home #faq .cp-fold{max-width:760px;margin-top:0}
+.cp-home #faq .cp-fold>summary{padding:16px 20px}
+.cp-home .home-faq{margin:0!important}
+
+@media (min-width:900px){
+  .cp-home .svc-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+@media (min-width:761px){
+  .cp-home footer{padding-top:36px!important;padding-bottom:24px!important}
+  .cp-home .foot-bot{padding-right:80px}
+  .cp-home .foot-top{grid-template-columns:2fr 1fr 1fr 1fr!important;gap:24px!important;margin-bottom:20px!important}
+}
+
+/* Vidhora */
+.cp-vidhora main section{padding-top:48px;padding-bottom:48px}
+.cp-vidhora .cp-tabs section{padding-top:24px}
+
+/* Vidhora layout fixes */
+.cp-vidhora .prop .pc{padding:0;border:0;border-radius:50%;display:grid;place-items:center}
+.cp-vidhora .pay-note{display:block}
+.cp-vidhora .hero-note{flex-wrap:wrap}
+
+/* Saudika */
+.cp-saudika .f{padding:20px 0;border-bottom:0}
+.cp-saudika .price{padding-top:40px;padding-bottom:40px}
+
+@media (max-width:760px){
+  .cp-tablist{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:20px 16px 8px;scrollbar-width:none}
+
+  /* side-scrolling card rows */
+  .svc-grid,#features .cards,#how .flow,#pricing .pgrid,#plans,.cp-home .prod-grid{display:flex!important;flex-direction:row!important;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding:16px 2px 10px!important}
+  .svc-grid>*,#features .cards>*,#how .flow>*,#pricing .pgrid>*,#plans>*,.cp-home .prod-grid>*{flex:0 0 82%!important;min-width:0;scroll-snap-align:start}
+  .svc-grid>*{flex-basis:70%!important}
+  #how .flow>*::after{display:none!important}
+  .cp-hint{display:block;margin:4px 0 0;text-align:center;font-size:12.5px;opacity:.7}
+
+  .cp-home .section{padding:32px 20px!important}
+  .cp-home #faq{padding:20px 16px!important}
+  .cp-home .cp-tabs .section{padding-top:12px!important}
+  .cp-home .clients{padding:28px 20px!important}
+  .cp-home .hero{padding-top:36px!important;padding-bottom:36px!important}
+  .cp-home .trust{grid-template-columns:1fr 1fr!important}
+  .cp-home .trust-item{padding:12px 8px!important}
+  .cp-home .trust-item:last-child{grid-column:1/-1}
+  .cp-home .illus-box{display:none!important}
+  .cp-home .why-grid,.cp-home .proc-row{display:grid!important;grid-template-columns:1fr 1fr!important}
+  .cp-home .why-card,.cp-home .proc-step{padding:14px!important}
+  .cp-home .why-num,.cp-home .proc-n{font-size:20px!important;margin-bottom:6px!important}
+  .cp-home .prod-bul{display:none!important}
+  .cp-home .prod-card>div:first-child{flex-wrap:wrap}
+  .cp-home .foot-top>div:first-child{grid-column:1/-1}
+
+  .cp-home .hero{padding-top:24px!important;padding-bottom:24px!important}
+  .cp-home .trust{grid-template-columns:repeat(3,1fr)!important}
+  .cp-home .trust-item{padding:10px 6px!important}
+  .cp-home .trust-item:last-child{grid-column:span 2}
+  .cp-home .trust-num{font-size:17px!important}
+  .cp-home .clients .chip{padding:10px 14px!important}
+  .cp-home .clients-row{gap:8px!important}
+  .cp-home footer{padding:28px 20px 156px!important}
+  .cp-home .foot-top{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 10px!important;margin-bottom:20px!important}
+  .cp-home .foot-top>div:not(:first-child) a{font-size:13px!important;line-height:1.35!important;margin-bottom:8px!important}
+  .cp-home .foot-brand-desc{display:none}
+  .cp-home .foot-contact a,.cp-home .foot-contact>*{margin-bottom:0!important;line-height:1.7!important}
+  .cp-home .foot-bot{gap:10px!important;padding-top:16px!important}
+
+  .cp-vidhora main section{padding-top:32px;padding-bottom:32px}
+  .cp-vidhora .cp-tabs section{padding-top:12px}
+  .cp-vidhora .hero .devicewrap{display:none}
+  .cp-vidhora .props-in{gap:8px!important;padding-top:14px!important;padding-bottom:14px!important;align-items:flex-start!important}
+
+  .cp-saudika .hero{padding-top:36px;padding-bottom:36px}
+}
+@media print{.cp-panel[hidden],.cp-more{display:block!important}}
