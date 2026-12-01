@@ -77,10 +77,12 @@
   if (one('#solutions') && one('#process')) {
     document.body.classList.add('cp-home');
     // Products come first; the other showcase sections share one set of tabs.
-    var video = one('#video'), products = one('#products');
-    if (video && products) video.parentNode.insertBefore(products, video);
-    tabs([one('#services'), video, one('#solutions'), one('#about'), one('#process')],
-      ['Services', 'Video', 'AI solutions', 'Why NavikTech', 'How we work'], 'explore', video);
+    var video = one('#video'), products = one('#products'), first = video || one('#services');
+    if (first && products) first.parentNode.insertBefore(products, first);
+    var panels = [one('#services'), video, one('#solutions'), one('#about'), one('#process')];
+    var labels = ['Services', 'Video', 'AI solutions', 'Why NavikTech', 'How we work'];
+    if (!video) { panels.splice(1, 1); labels.splice(1, 1); } // video section is hidden in index.html
+    tabs(panels, labels, 'explore', first);
     var faq = one('#faq'), answers = one('#faq .home-faq'), title = one('#faq h2');
     if (answers && title) {
       fold([answers], title);

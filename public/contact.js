@@ -3,7 +3,7 @@
 (function () {
   // Enquiries are sent through Formspree. If sending fails, the visitor is offered WhatsApp.
   var FORM_ENDPOINT = 'https://formspree.io/f/xaeogqbl';
-  var WHATSAPP = '919315696482';
+  var WHATSAPP = '918987612158';
   var EMAIL = 'mail@naviktech.co.in';
   var NEEDS = ['Vidhora demo (for Advocates)', 'Saudika demo (for Distributors)', 'Custom software / services', 'Other'];
 
@@ -94,7 +94,7 @@
           '<a class="ct-wa" target="_blank" rel="noopener">' + 'WhatsApp</a>' +
           '<a class="ct-mail" href="mailto:' + EMAIL + '"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</a>' +
         '</div>' +
-        '<p class="ct-note">Call <a href="tel:+919315696482">+91 93156 96482</a> · Mon–Sat, 9am–7pm IST</p>' +
+        '<p class="ct-note">Call <a href="tel:+918987612158">+91 89876 12158</a> · Mon–Sat, 9am–7pm IST</p>' +
       '</div>' +
     '</div>' +
     '<button type="button" class="ct-x" aria-label="Close">×</button>';
